@@ -1,0 +1,79 @@
+/* basic root variables */
+:root {
+    /* background color */
+    --main-bg: hsl(48deg 33.33% 97.06% / 80%);
+
+    /* normal text color */
+    --dark-text: #333;
+
+    /* button background color */
+    --btn-color: #c96442;
+}
+/* anchor tag */
+a {
+    /* link color */
+    color: var(--dark-text) !important;
+
+    /* remove underline */
+    text-decoration: none;
+}
+/* navbar links */
+.nav-link {
+    /* font size for menu */
+    font-size: 18px;
+}
+/* navbar background */
+.bg-body-tertiary {
+    /* navbar background color */
+    background-color: var(--main-bg) !important;
+}
+/* logo section */
+.logo-link {
+    /* flex for logo and text */
+    display: flex;
+
+    /* center vertically */
+    align-items: center;
+}
+/* logo text style */
+.logo-text {
+    font-size: 25px;
+    padding-left: 10px;
+}
+/* sign in button */
+.btn-warning {
+    /* button background */
+    background-color: var(--btn-color) !important;
+
+    /* rounded corners */
+    border-radius: 8px;
+
+    /* little bold text */
+    font-weight: 500;
+}
+/* banner section */
+.banner {
+    /* relative position for overlay */
+    position: relative;
+
+    /* full screen height */
+    height: 100vh;
+}
+
+/* banner overlay */
+.banner::before {
+    content: "";
+
+    /* absolute overlay */
+    position: absolute;
+
+    /* full size */
+    inset: 0;
+
+    /* white gradient */
+    background: linear-gradient(
+        357deg,
+        rgba(255, 255, 255, 1) 15%,
+        rgba(255, 255, 255, 0.11) 50%
+    );
+}
